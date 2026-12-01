@@ -1,0 +1,407 @@
+[
+ {
+  "day": 1,
+  "src": "d01_orbit_meridian",
+  "cat": "orbit",
+  "hook": "Hold the line",
+  "body": "MOTHERSHIP: The Last Stand, over Marrowhold. Seat of the Marrow Reach Line. Keystone was laid down here as a yard. Aim the Prime Battery, the largest gun the Compact ever mounted.",
+  "track": "mus_boss",
+  "mstart": 0
+ },
+ {
+  "day": 2,
+  "src": "d02_boss_maw",
+  "cat": "boss",
+  "hook": "Here comes the Maw",
+  "body": "In MOTHERSHIP: The Last Stand, the Maw, a Kharon flagship, comes for Keystone. Drop into build mode and time slows to a crawl while you socket structures onto the hull.",
+  "track": "mus_boss_maw",
+  "mstart": 7
+ },
+ {
+  "day": 3,
+  "src": "d03_battery_mire",
+  "cat": "battery",
+  "hook": "Aim the Prime Battery",
+  "body": "MOTHERSHIP: The Last Stand, over Mire. A swamp world with a sky full of wrecks. Socket 13 structures onto Keystone's hull and habitat ring and upgrade them to Mk III.",
+  "track": "mus_boss_choir",
+  "mstart": 14
+ },
+ {
+  "day": 4,
+  "src": "d04_drop_scar",
+  "cat": "drop",
+  "hook": "Build under fire",
+  "body": "MOTHERSHIP: The Last Stand, over The Scar. A torn region of space bleeding light. Switch between six primary weapon families, from the Pulse Driver to the Storm Array.",
+  "track": "mus_intense",
+  "mstart": 21
+ },
+ {
+  "day": 5,
+  "src": "d05_kill_maw",
+  "cat": "kill",
+  "hook": "The Maw falls",
+  "body": "In MOTHERSHIP: The Last Stand, the Maw goes down. Turn the battle with 10 command abilities, from Chrono Field to EMP Nova.",
+  "track": "mus_intense2",
+  "mstart": 28
+ },
+ {
+  "day": 6,
+  "src": "d06_push_gloam",
+  "cat": "push",
+  "hook": "The station is the weapon",
+  "body": "MOTHERSHIP: The Last Stand, over Gloam. A dim red dwarf ringed by black rock. Twenty-three Kharon hulls, from Skimmers that rake the guns to Splinters that break into Slivers.",
+  "track": "mus_intense3",
+  "mstart": 35
+ },
+ {
+  "day": 7,
+  "src": "d07_ring_brink",
+  "cat": "ring",
+  "hook": "Along the ring",
+  "body": "MOTHERSHIP: The Last Stand, over The Brink. The edge of charted space. Tear off a flagship's batteries, shield generators, launch bays and heat vents one by one.",
+  "track": "mus_surge",
+  "mstart": 2
+ },
+ {
+  "day": 8,
+  "src": "d08_orbit_caldera",
+  "cat": "orbit",
+  "hook": "The last fortress",
+  "body": "MOTHERSHIP: The Last Stand, over Caldera. A furious young star that the miners call the Anvil. Each cycle you choose where Keystone jumps, while the worlds you cannot reach fall back.",
+  "track": "mus_surge2",
+  "mstart": 9
+ },
+ {
+  "day": 9,
+  "src": "d09_boss_harbinger",
+  "cat": "boss",
+  "hook": "Meet the Harbinger",
+  "body": "In MOTHERSHIP: The Last Stand, the Harbinger, a Kharon flagship, comes for Keystone. Spend on 79 research nodes and hire and train named wings between battles.",
+  "track": "mus_surge3",
+  "mstart": 16
+ },
+ {
+  "day": 10,
+  "src": "d10_battery_wardens",
+  "cat": "battery",
+  "hook": "Lead the target",
+  "body": "MOTHERSHIP: The Last Stand, over Warden's Gate. The last gate before the frontier opens. Every run earns Command XP for the Admiralty: 32 standing orders and 10 Ascension levels.",
+  "track": "mus_warroom",
+  "mstart": 23
+ },
+ {
+  "day": 11,
+  "src": "d11_drop_thorn",
+  "cat": "drop",
+  "hook": "Seen from above",
+  "body": "MOTHERSHIP: The Last Stand, over Thorn. Black spires rise out of a dead sea. A full campaign across 24 systems in 3 sectors, plus Skirmish, Endless Siege and Training.",
+  "track": "mus_warroom2",
+  "mstart": 30
+ },
+ {
+  "day": 12,
+  "src": "d12_kill_harbinger",
+  "cat": "kill",
+  "hook": "Down goes the Harbinger",
+  "body": "In MOTHERSHIP: The Last Stand, the Harbinger goes down. Eleven thousand crew live on Keystone's habitat ring.",
+  "track": "mus_warroom3",
+  "mstart": 37
+ },
+ {
+  "day": 13,
+  "src": "d13_push_durn",
+  "cat": "push",
+  "hook": "Eleven thousand crew",
+  "body": "MOTHERSHIP: The Last Stand, over Durn. A mined-out belt over a furnace world, lit orange by the forges. The Darves came out of it in Year 2 and have not let anyone back in. Back your primary with secondaries from the Siege Torpedo to the Orbital Barrage.",
+  "track": "mus_boss",
+  "mstart": 4
+ },
+ {
+  "day": 14,
+  "src": "d14_ring_cinder",
+  "cat": "ring",
+  "hook": "Close pass",
+  "body": "MOTHERSHIP: The Last Stand, over Cinder. A shattered world, still burning. Reforge every barrel in the Foundry.",
+  "track": "mus_boss_maw",
+  "mstart": 11
+ },
+ {
+  "day": 15,
+  "src": "d15_orbit_halvard",
+  "cat": "orbit",
+  "hook": "Keystone stands",
+  "body": "MOTHERSHIP: The Last Stand, over Hartree. An ore belt worked since before the Register was kept. Defend a system, break a siege, escort a convoy, hold out or take on a flagship.",
+  "track": "mus_boss_choir",
+  "mstart": 18
+ },
+ {
+  "day": 16,
+  "src": "d16_boss_tyrant",
+  "cat": "boss",
+  "hook": "The Tyrant arrives",
+  "body": "In MOTHERSHIP: The Last Stand, the Tyrant dreadnought, a Kharon flagship, comes for Keystone. Aim the Prime Battery, the largest gun the Compact ever mounted.",
+  "track": "mus_intense",
+  "mstart": 25
+ },
+ {
+  "day": 17,
+  "src": "d17_battery_brightwater",
+  "cat": "battery",
+  "hook": "One gun. Every wave.",
+  "body": "MOTHERSHIP: The Last Stand, over Brightwater. Bright seas under a blue-white star. Drop into build mode and time slows to a crawl while you socket structures onto the hull.",
+  "track": "mus_intense2",
+  "mstart": 32
+ },
+ {
+  "day": 18,
+  "src": "d18_drop_crown",
+  "cat": "drop",
+  "hook": "Hold the Reach",
+  "body": "MOTHERSHIP: The Last Stand, over Lastlight. The last charted light before the Foldmouth, over a shattered moon. Socket 13 structures onto Keystone's hull and habitat ring and upgrade them to Mk III.",
+  "track": "mus_intense3",
+  "mstart": 39
+ },
+ {
+  "day": 19,
+  "src": "d19_kill_tyrant",
+  "cat": "kill",
+  "hook": "Piece by piece",
+  "body": "In MOTHERSHIP: The Last Stand, the Tyrant dreadnought goes down. Switch between six primary weapon families, from the Pulse Driver to the Storm Array.",
+  "track": "mus_surge",
+  "mstart": 6
+ },
+ {
+  "day": 20,
+  "src": "d20_push_thule",
+  "cat": "push",
+  "hook": "Last of the Compact",
+  "body": "MOTHERSHIP: The Last Stand, over Thule. Ice forts of the Reach militia, garrisoned since Year 1. Turn the battle with 10 command abilities, from Chrono Field to EMP Nova.",
+  "track": "mus_surge2",
+  "mstart": 13
+ },
+ {
+  "day": 21,
+  "src": "d21_ring_hollow",
+  "cat": "ring",
+  "hook": "Every structure counts",
+  "body": "MOTHERSHIP: The Last Stand, over Stillmere. A battle group died here. The Hollow have not come back for the keels. Signals cannot say why. Twenty-three Kharon hulls, from Skimmers that rake the guns to Splinters that break into Slivers.",
+  "track": "mus_surge3",
+  "mstart": 20
+ },
+ {
+  "day": 22,
+  "src": "d22_orbit_osprey",
+  "cat": "orbit",
+  "hook": "Nothing gets past",
+  "body": "MOTHERSHIP: The Last Stand, over Osprey. Floating cities of refugees and fishers. Tear off a flagship's batteries, shield generators, launch bays and heat vents one by one.",
+  "track": "mus_warroom",
+  "mstart": 27
+ },
+ {
+  "day": 23,
+  "src": "d23_boss_sunbreaker",
+  "cat": "boss",
+  "hook": "Break the Sunbreaker",
+  "body": "In MOTHERSHIP: The Last Stand, the Sunbreaker siege titan, a Kharon flagship, comes for Keystone. Each cycle you choose where Keystone jumps, while the worlds you cannot reach fall back.",
+  "track": "mus_warroom2",
+  "mstart": 34
+ },
+ {
+  "day": 24,
+  "src": "d24_battery_pyrrhic",
+  "cat": "battery",
+  "hook": "Fire control",
+  "body": "MOTHERSHIP: The Last Stand, over Pyrrhic. The first Hollow line broken in the Reach. The cost is on the canopy wall. Spend on 79 research nodes and hire and train named wings between battles.",
+  "track": "mus_warroom3",
+  "mstart": 1
+ },
+ {
+  "day": 25,
+  "src": "d25_drop_meridian",
+  "cat": "drop",
+  "hook": "The ring holds",
+  "body": "MOTHERSHIP: The Last Stand, over Marrowhold. Seat of the Marrow Reach Line. Keystone was laid down here as a yard. Every run earns Command XP for the Admiralty: 32 standing orders and 10 Ascension levels.",
+  "track": "mus_boss",
+  "mstart": 8
+ },
+ {
+  "day": 26,
+  "src": "d26_kill_sunbreaker",
+  "cat": "kill",
+  "hook": "Break them",
+  "body": "In MOTHERSHIP: The Last Stand, the Sunbreaker siege titan goes down. A full campaign across 24 systems in 3 sectors, plus Skirmish, Endless Siege and Training.",
+  "track": "mus_boss_maw",
+  "mstart": 15
+ },
+ {
+  "day": 27,
+  "src": "d27_push_mire",
+  "cat": "push",
+  "hook": "Keystone",
+  "body": "MOTHERSHIP: The Last Stand, over Mire. A swamp world with a sky full of wrecks. Eleven thousand crew live on Keystone's habitat ring.",
+  "track": "mus_boss_choir",
+  "mstart": 22
+ },
+ {
+  "day": 28,
+  "src": "d28_ring_scar",
+  "cat": "ring",
+  "hook": "Under the guns",
+  "body": "MOTHERSHIP: The Last Stand, over The Scar. A torn region of space bleeding light. Back your primary with secondaries from the Siege Torpedo to the Orbital Barrage.",
+  "track": "mus_intense",
+  "mstart": 29
+ },
+ {
+  "day": 29,
+  "src": "d29_orbit_tessaly",
+  "cat": "orbit",
+  "hook": "Hold the line",
+  "body": "MOTHERSHIP: The Last Stand, over Calloway. Skimmer stations harvest fuel from the storms. Reforge every barrel in the Foundry.",
+  "track": "mus_intense2",
+  "mstart": 36
+ },
+ {
+  "day": 30,
+  "src": "d30_boss_worldship",
+  "cat": "boss",
+  "hook": "Here comes the Worldship",
+  "body": "In MOTHERSHIP: The Last Stand, the Worldship, a Kharon flagship, comes for Keystone. Defend a system, break a siege, escort a convoy, hold out or take on a flagship.",
+  "track": "mus_intense3",
+  "mstart": 3
+ },
+ {
+  "day": 31,
+  "src": "d31_battery_brink",
+  "cat": "battery",
+  "hook": "Aim the Prime Battery",
+  "body": "MOTHERSHIP: The Last Stand, over The Brink. The edge of charted space. Aim the Prime Battery, the largest gun the Compact ever mounted.",
+  "track": "mus_surge",
+  "mstart": 10
+ },
+ {
+  "day": 32,
+  "src": "d32_drop_caldera",
+  "cat": "drop",
+  "hook": "Build under fire",
+  "body": "MOTHERSHIP: The Last Stand, over Caldera. A furious young star that the miners call the Anvil. Drop into build mode and time slows to a crawl while you socket structures onto the hull.",
+  "track": "mus_surge2",
+  "mstart": 17
+ },
+ {
+  "day": 33,
+  "src": "d33_kill_worldship",
+  "cat": "kill",
+  "hook": "The Worldship falls",
+  "body": "In MOTHERSHIP: The Last Stand, the Worldship goes down. Socket 13 structures onto Keystone's hull and habitat ring and upgrade them to Mk III.",
+  "track": "mus_surge3",
+  "mstart": 24
+ },
+ {
+  "day": 34,
+  "src": "d34_push_wardens",
+  "cat": "push",
+  "hook": "The station is the weapon",
+  "body": "MOTHERSHIP: The Last Stand, over Warden's Gate. The last gate before the frontier opens. Switch between six primary weapon families, from the Pulse Driver to the Storm Array.",
+  "track": "mus_warroom",
+  "mstart": 31
+ },
+ {
+  "day": 35,
+  "src": "d35_ring_thorn",
+  "cat": "ring",
+  "hook": "Along the ring",
+  "body": "MOTHERSHIP: The Last Stand, over Thorn. Black spires rise out of a dead sea. Turn the battle with 10 command abilities, from Chrono Field to EMP Nova.",
+  "track": "mus_warroom2",
+  "mstart": 38
+ },
+ {
+  "day": 36,
+  "src": "d36_orbit_lindqvist",
+  "cat": "orbit",
+  "hook": "The last fortress",
+  "body": "MOTHERSHIP: The Last Stand, over Lindqvist. Navigators avoid the blue static of Lindqvist. Twenty-three Kharon hulls, from Skimmers that rake the guns to Splinters that break into Slivers.",
+  "track": "mus_warroom3",
+  "mstart": 5
+ },
+ {
+  "day": 37,
+  "src": "d37_boss_maw",
+  "cat": "boss",
+  "hook": "Meet the Maw",
+  "body": "In MOTHERSHIP: The Last Stand, the Maw, a Kharon flagship, comes for Keystone. Tear off a flagship's batteries, shield generators, launch bays and heat vents one by one.",
+  "track": "mus_boss",
+  "mstart": 12
+ },
+ {
+  "day": 38,
+  "src": "d38_battery_cinder",
+  "cat": "battery",
+  "hook": "Lead the target",
+  "body": "MOTHERSHIP: The Last Stand, over Cinder. A shattered world, still burning. Each cycle you choose where Keystone jumps, while the worlds you cannot reach fall back.",
+  "track": "mus_boss_maw",
+  "mstart": 19
+ },
+ {
+  "day": 39,
+  "src": "d39_drop_halvard",
+  "cat": "drop",
+  "hook": "Seen from above",
+  "body": "MOTHERSHIP: The Last Stand, over Hartree. An ore belt worked since before the Register was kept. Spend on 79 research nodes and hire and train named wings between battles.",
+  "track": "mus_boss_choir",
+  "mstart": 26
+ },
+ {
+  "day": 40,
+  "src": "d40_kill_maw",
+  "cat": "kill",
+  "hook": "Down goes the Maw",
+  "body": "In MOTHERSHIP: The Last Stand, the Maw goes down. Every run earns Command XP for the Admiralty: 32 standing orders and 10 Ascension levels.",
+  "track": "mus_intense",
+  "mstart": 33
+ },
+ {
+  "day": 41,
+  "src": "d41_push_brightwater",
+  "cat": "push",
+  "hook": "Eleven thousand crew",
+  "body": "MOTHERSHIP: The Last Stand, over Brightwater. Bright seas under a blue-white star. A full campaign across 24 systems in 3 sectors, plus Skirmish, Endless Siege and Training.",
+  "track": "mus_intense2",
+  "mstart": 0
+ },
+ {
+  "day": 42,
+  "src": "d42_ring_crown",
+  "cat": "ring",
+  "hook": "Close pass",
+  "body": "MOTHERSHIP: The Last Stand, over Lastlight. The last charted light before the Foldmouth, over a shattered moon. Eleven thousand crew live on Keystone's habitat ring.",
+  "track": "mus_intense3",
+  "mstart": 7
+ },
+ {
+  "day": 43,
+  "src": "d43_orbit_corvin",
+  "cat": "orbit",
+  "hook": "Keystone stands",
+  "body": "MOTHERSHIP: The Last Stand, over Corvin. The militia stopped a Hollow probe here in Year 1. The hulks remain. Back your primary with secondaries from the Siege Torpedo to the Orbital Barrage.",
+  "track": "mus_surge",
+  "mstart": 14
+ },
+ {
+  "day": 44,
+  "src": "d44_boss_harbinger",
+  "cat": "boss",
+  "hook": "The Harbinger arrives",
+  "body": "In MOTHERSHIP: The Last Stand, the Harbinger, a Kharon flagship, comes for Keystone. Reforge every barrel in the Foundry.",
+  "track": "mus_surge2",
+  "mstart": 21
+ },
+ {
+  "day": 45,
+  "src": "d45_battery_hollow",
+  "cat": "battery",
+  "hook": "One gun. Every wave.",
+  "body": "MOTHERSHIP: The Last Stand, over Stillmere. A battle group died here. The Hollow have not come back for the keels. Signals cannot say why. Defend a system, break a siege, escort a convoy, hold out or take on a flagship.",
+  "track": "mus_surge3",
+  "mstart": 28
+ }
+]
