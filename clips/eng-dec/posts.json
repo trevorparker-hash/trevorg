@@ -1,0 +1,254 @@
+[
+ {
+  "day": 1,
+  "src": "forest_day_a+forest_day_b",
+  "hook": "Trees four kilometers tall",
+  "body": "Engagement 6.6 adds the Grand Forest: trees four kilometers tall on an uncharted world, with boughs wide enough to land a frigate on."
+ },
+ {
+  "day": 2,
+  "src": "hurricane_a+hurricane_b",
+  "hook": "Every light gun at once",
+  "body": "Engagement 6.6 adds the Iron Hurricane giga. Your PD, flak, autocannons and repeaters run hot together: 2.4x the rate of fire, 1.8x the range, 2.2x the damage."
+ },
+ {
+  "day": 3,
+  "src": "titans18+titan18late",
+  "hook": "Two Titans. Pick a side.",
+  "body": "In Engagement, heat 18 is War on Two Fronts: two Titans of different factions fold in from opposite sides, hostile to you and to each other. Use the clash."
+ },
+ {
+  "day": 4,
+  "src": "frost_blizzard_a+frost_blizzard_b",
+  "hook": "Whiteout",
+  "body": "Engagement 6.6 adds Whitefall, a field of ice crystal clusters on a snowfield. Blizzards stream the snow downwind and close visibility to a sixth."
+ },
+ {
+  "day": 5,
+  "src": "astro_ult_a+astro_ult_b",
+  "hook": "A black hole in a cage",
+  "body": "Engagement's Astrolabe is a gravity Titan built round a caged black hole. Unleashed Anomaly pulls frigates in from 3 km, swallows fighters, then bursts across 2 km."
+ },
+ {
+  "day": 6,
+  "src": "forest_hollow_a+forest_hollow_b",
+  "hook": "Fly through the tree",
+  "body": "Engagement's Grand Forest has old trunks hollow straight through, and you can fly down them. New in patch 6.6."
+ },
+ {
+  "day": 7,
+  "src": "griffon_stoop_a+griffon_stoop_b",
+  "hook": "Every Skua at one mark",
+  "body": "Engagement's Griffon is a battle carrier. Stoop marks a target, every Skua launches at it with four Gannet bombers, and the mark takes 60% more damage."
+ },
+ {
+  "day": 8,
+  "src": "abyss_a+abyss_b",
+  "hook": "A wall of water",
+  "body": "Engagement 6.6 adds the Abyssal Surge giga. A wall of water rolls out 2.8 km from your flagship, shoves everything outward and freezes what it reaches for 3 seconds."
+ },
+ {
+  "day": 9,
+  "src": "grandfleet_a+grandfleet_b",
+  "hook": "Eighteen ships, on call",
+  "body": "Engagement 6.6 adds three Grand Fleet levels. At level 4, 18 Admiralty ships fold in round your flagship for 60 seconds, 2.6 times as tough, twice a run."
+ },
+ {
+  "day": 10,
+  "src": "conc_hero+conc_nova",
+  "hook": "The Annihilation Shot",
+  "body": "Engagement's Extermināns fires the Annihilation Shot down her heading, and the blast where it lands is bigger than Sunfall's."
+ },
+ {
+  "day": 11,
+  "src": "forest_night_a+forest_night_b",
+  "hook": "Fireflies in the dark",
+  "body": "Engagement's Grand Forest has a night look: moonlight through the leaves, and the forest fills with fireflies. By day it is drifting leaves and pollen."
+ },
+ {
+  "day": 12,
+  "src": "frost_aurora_a+frost_aurora_b",
+  "hook": "Aurora over the ice",
+  "body": "Engagement's Whitefall has an aurora on its night look, over 46 ice crystal clusters and heavy wind-driven snow. New in patch 6.6."
+ },
+ {
+  "day": 13,
+  "src": "heph_forge_a+heph_forge_b",
+  "hook": "A repair ship, armed",
+  "body": "Engagement's Hephaestus is a repair ship pressed into the line. Her repair bay builds Forgefire gunship drones that hover round her and fight what comes near."
+ },
+ {
+  "day": 14,
+  "src": "killrock+push19",
+  "hook": "Break it before it lands",
+  "body": "Engagement's planet-killer: the Hollow have grown drives into an asteroid and pointed it at a planet. Shoot out its drives before it gets through."
+ },
+ {
+  "day": 15,
+  "src": "forest_sun_a+forest_sun_b",
+  "hook": "Stay out of the light",
+  "body": "Engagement's Grand Forest has three hazards: sun shafts that burn through the canopy, wind gusts that shove everything off course, and falling boughs."
+ },
+ {
+  "day": 16,
+  "src": "rain_city_a+rain_city_b",
+  "hook": "Rain on Tessaly Down",
+  "body": "Engagement 6.6 adds rain. Tessaly Down, the Lattice, the Aerie, Sable Sound, the Strand and the Grand Forest can roll a rainy run with an overcast look."
+ },
+ {
+  "day": 17,
+  "src": "astro_lens_a+astro_lens_b",
+  "hook": "The Hawking lens",
+  "body": "Engagement's Astrolabe fires the Hawking lens, a beam down her bow that burns what it crosses and leaves radiation fields along its line for 12 seconds."
+ },
+ {
+  "day": 18,
+  "src": "lattice_a+lattice_b",
+  "hook": "A world that is one city",
+  "body": "Engagement's Lattice is a machine city that covers its whole world, its towers tied together by spans a warship can fly under."
+ },
+ {
+  "day": 19,
+  "src": "prog_reveal+prog_flank",
+  "hook": "The size of a range of hills",
+  "body": "In Engagement, hold fifteen minutes in the Last Nest at heat 20 and the Progenitor arrives. It is the size of a range of hills."
+ },
+ {
+  "day": 20,
+  "src": "frost_break_a+frost_break_b",
+  "hook": "The ice gives way",
+  "body": "In Engagement's Whitefall, shots and missiles wear the ice down. Worn through, a crystal breaks off and falls on whatever is under it."
+ },
+ {
+  "day": 21,
+  "src": "griffon_wing_a+griffon_wing_b",
+  "hook": "Two ships in one hull",
+  "body": "Engagement's Griffon has a raider's bow with two barbettes and a flight deck aft. Four Skua fighters fly from her catapults at your lock."
+ },
+ {
+  "day": 22,
+  "src": "strand_a+strand_b",
+  "hook": "The ground goes overhead",
+  "body": "Engagement's Strand is the inside of a ring world. The ground climbs away ahead, closes over your head and comes back down behind you."
+ },
+ {
+  "day": 23,
+  "src": "raq17+verm_tide",
+  "hook": "Locust Season",
+  "body": "In Engagement, heat 17 is Locust Season: a Raq swarm on every sortie, with half again as many drones."
+ },
+ {
+  "day": 24,
+  "src": "forest_bough_a+forest_bough_b",
+  "hook": "Timber",
+  "body": "In Engagement's Grand Forest, two calls after a wind gust, a great bough breaks off its tree and falls on whatever is below it."
+ },
+ {
+  "day": 25,
+  "src": "heph_ult_a+heph_ult_b",
+  "hook": "Forge Overclock",
+  "body": "Engagement's Hephaestus throws 8 hot strike drones from her forge with Forge Overclock. They burst on their targets and leave them burning."
+ },
+ {
+  "day": 26,
+  "src": "shroud_b+shroud_a",
+  "hook": "Get close",
+  "body": "In Engagement's Shroud, a gas cloud so thick that long range barely works, hits land harder inside 600 m and weaker past 1,800 m."
+ },
+ {
+  "day": 27,
+  "src": "simon_drill+simon_ult",
+  "hook": "The drill stayed in",
+  "body": "Engagement's Simon is a Kessel bore built to cut a moon's crust open. The yard took the cargo bays out and put guns in. It did not take the drill out."
+ },
+ {
+  "day": 28,
+  "src": "rain_sea_a+rain_sea_b",
+  "hook": "Rain on Sable Sound",
+  "body": "Engagement's Sable Sound can roll a rainy run since patch 6.6, with an overcast look of its own."
+ },
+ {
+  "day": 29,
+  "src": "command_fort_a+command_fort_b",
+  "hook": "The Command, a fortress",
+  "body": "Engagement's Command is rebuilt as a fortress, an armored keep under her hub and four pylons as shield towers. While Fire Mission runs, every light on her burns red."
+ },
+ {
+  "day": 30,
+  "src": "hadrin_line_a+hadrin_line_b",
+  "hook": "Already an hour old",
+  "body": "Engagement's Hadrin Gap is the war's biggest fleet action, already an hour old when you jump in. The first battle is right ahead of you."
+ },
+ {
+  "day": 31,
+  "src": "stiletto_a+stiletto_b",
+  "hook": "Strike from the dark",
+  "body": "Engagement's Stiletto escort closes cloaked with its guns cold, then breaks cover for 4.5 seconds of ambush fire that hits 2.2 times as hard."
+ },
+ {
+  "day": 32,
+  "src": "clash51+escort",
+  "hook": "Titans clash",
+  "body": "Engagement's Titan clash: two Titans from different factions fold in with their escorts and go at each other. Pick the one you want dead."
+ },
+ {
+  "day": 33,
+  "src": "forest_rain_a+forest_rain_b",
+  "hook": "Rain in the forest",
+  "body": "Engagement's Grand Forest can roll a rainy run, with an overcast look of its own. The forest opens after Hadrin Gap."
+ },
+ {
+  "day": 34,
+  "src": "mendbeam_a+mendbeam_b",
+  "hook": "Keep the wing alive",
+  "body": "Engagement's Mending beam finds the most damaged friendly ship within 2,600 m, an escort or another flagship, and mends its hull."
+ },
+ {
+  "day": 35,
+  "src": "ire_spread+ire_bank",
+  "hook": "Full Spread",
+  "body": "Engagement's Ire carries two triple torpedo banks trained over the side and fires Full Spread. Her guns are ordinary. Her torpedoes are not."
+ },
+ {
+  "day": 36,
+  "src": "rain_lattice_a+rain_lattice_b",
+  "hook": "Rain on the machine city",
+  "body": "Engagement's Lattice can roll a rainy run since patch 6.6, rain falling between towers up to 2,500 m tall."
+ },
+ {
+  "day": 37,
+  "src": "frost_day_a+frost_day_b",
+  "hook": "Ice a kilometer high",
+  "body": "Engagement's Whitefall is a frozen world under a storm that never stops. Spires of old ice stand a kilometer out of the shelf."
+ },
+ {
+  "day": 38,
+  "src": "prog_call+prog_shed",
+  "hook": "The last boss",
+  "body": "Engagement's heat 20 is the Last Nest, flown only in the Extermināns, where the Hollow breed. Hold fifteen minutes and the Progenitor comes."
+ },
+ {
+  "day": 39,
+  "src": "hadrin_carrier_a+hadrin_carrier_b",
+  "hook": "Carriers still launching",
+  "body": "Engagement's Hadrin Gap runs battle lines, a carrier strike and a boarding war back to back from the first second."
+ },
+ {
+  "day": 40,
+  "src": "forest_canopy_a+forest_canopy_b",
+  "hook": "Above the canopy",
+  "body": "Engagement's Hephaestus over the Grand Forest, where trees stand four kilometers tall. The forest is one of two new sectors in patch 6.6."
+ },
+ {
+  "day": 41,
+  "src": "rain_aerie_a+rain_aerie_b",
+  "hook": "Rain over the Aerie",
+  "body": "Engagement's Aerie can roll a rainy run since patch 6.6. Six sectors can now fly under rain, each with an overcast look."
+ },
+ {
+  "day": 42,
+  "src": "lumen+lodestar",
+  "hook": "Wings and radars move",
+  "body": "In Engagement, flagship rigs move: the Lodestar's solar wings pitch and the Lumen's radar spins."
+ }
+]
